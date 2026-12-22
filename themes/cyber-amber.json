@@ -1,0 +1,14 @@
+{
+  "name": "Cyber Amber",
+  "author": "kitsuneorg",
+  "mode": "dark",
+  "colors": {
+    "bg": "#12100d",
+    "panel": "#1b1712",
+    "fg": "#f4ead8",
+    "muted": "#a8987c",
+    "border": "#362d21",
+    "hover": "#262017",
+    "accent": "#f59e0b"
+  }
+}

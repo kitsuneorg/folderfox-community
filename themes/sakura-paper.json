@@ -1,0 +1,14 @@
+{
+  "name": "Sakura Paper",
+  "author": "kitsuneorg",
+  "mode": "light",
+  "colors": {
+    "bg": "#fcf6f8",
+    "panel": "#f5eaf0",
+    "fg": "#2b2028",
+    "muted": "#6e5666",
+    "border": "#e3cedb",
+    "hover": "#eedde7",
+    "accent": "#d95b8c"
+  }
+}

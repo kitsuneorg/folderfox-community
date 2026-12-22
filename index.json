@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-22T12:28:05Z",
+  "themes": [
+    {
+      "id": "cyber-amber",
+      "name": "Cyber Amber",
+      "author": "kitsuneorg",
+      "dark": true,
+      "colors": [
+        "#12100d",
+        "#1b1712",
+        "#f4ead8",
+        "#a8987c",
+        "#362d21",
+        "#262017"
+      ],
+      "accent": "#f59e0b",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-themes/main/themes/cyber-amber.json",
+      "sha256": "58c0d30a13dbb97c33f03676e883c6481051c16a01e854021a2503ac182324c0"
+    },
+    {
+      "id": "midnight-fox",
+      "name": "Midnight Fox",
+      "author": "kitsuneorg",
+      "dark": true,
+      "colors": [
+        "#10141c",
+        "#171d28",
+        "#e6ebf5",
+        "#94a0b8",
+        "#273145",
+        "#1f2838"
+      ],
+      "accent": "#e5714a",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-themes/main/themes/midnight-fox.json",
+      "sha256": "b96e1e7febe6b2a83a2c59a655b0891eca2f12627db4e994ce0d92e7c0b15abe"
+    },
+    {
+      "id": "sakura-paper",
+      "name": "Sakura Paper",
+      "author": "kitsuneorg",
+      "dark": false,
+      "colors": [
+        "#fcf6f8",
+        "#f5eaf0",
+        "#2b2028",
+        "#6e5666",
+        "#e3cedb",
+        "#eedde7"
+      ],
+      "accent": "#d95b8c",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-themes/main/themes/sakura-paper.json",
+      "sha256": "57a47d89140f830ced09908816bd73460fe3c6071f31b73be8764c087d3bbf31"
+    }
+  ]
+}

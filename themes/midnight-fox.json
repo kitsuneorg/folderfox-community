@@ -1,0 +1,14 @@
+{
+  "name": "Midnight Fox",
+  "author": "kitsuneorg",
+  "mode": "dark",
+  "colors": {
+    "bg": "#10141c",
+    "panel": "#171d28",
+    "fg": "#e6ebf5",
+    "muted": "#94a0b8",
+    "border": "#273145",
+    "hover": "#1f2838",
+    "accent": "#e5714a"
+  }
+}
