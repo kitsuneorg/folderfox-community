@@ -1,26 +1,15 @@
-# FolderFox Themes
+# FolderFox Community
 
-Community theme catalog for [FolderFox](https://github.com/kitsuneorg/folderfox).
+Official community catalog for [FolderFox](https://github.com/kitsuneorg/folderfox): **Themes**, **Icon Packs**, and **Languages** in one repository.
 
-- **Catalog index:** `https://raw.githubusercontent.com/kitsuneorg/folderfox-themes/main/index.json`
-- **Submit from FolderFox:** **Settings → Appearance → Theme & Palette → Publish…** (opens a PR here automatically for review).
-- **Submit manually:** add `themes/<slug>.json` and open a Pull Request. CI validates the palette and rebuilds `index.json` on merge.
+## Catalog URLs
 
-## Theme JSON format
+- **Themes:** `https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/index.json` (`themes/<id>.json`)
+- **Icon Packs:** `https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/index.json` (`icons/packs/<id>.zip`)
+- **Languages:** `https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/languages/index.json` (`languages/files/<code>.json`)
 
-```json
-{
-  "name": "Midnight Fox",
-  "author": "kitsuneorg",
-  "mode": "dark",
-  "colors": {
-    "bg": "#10141c",
-    "panel": "#171d28",
-    "fg": "#e6ebf5",
-    "muted": "#94a0b8",
-    "border": "#273145",
-    "hover": "#1f2838",
-    "accent": "#e5714a"
-  }
-}
-```
+## Contributing
+
+- **Themes:** submit directly from FolderFox (**Settings → Appearance → Theme & Palette → Publish…**) or add `themes/<slug>.json` via Pull Request. CI validates contrast/schema and rebuilds `index.json` on merge. See [docs/THEMES.md](https://github.com/kitsuneorg/folderfox/blob/main/docs/THEMES.md).
+- **Icon Packs:** add `icons/packs/<id>.zip` (flat `.svg`/`.png`/`.ico`/`.webp` files) and register its SHA-256 entry in `icons/index.json` via Pull Request. See [docs/ICONS.md](https://github.com/kitsuneorg/folderfox/blob/main/docs/ICONS.md).
+- **Languages:** add `languages/files/<code>.json` and register its SHA-256 entry in `languages/index.json` via Pull Request. See [docs/LANGUAGES.md](https://github.com/kitsuneorg/folderfox/blob/main/docs/LANGUAGES.md).

@@ -6,7 +6,7 @@ import path from "node:path";
 const CHECK_ONLY = process.argv.includes("--check");
 const THEMES_DIR = path.resolve("themes");
 const INDEX_PATH = path.resolve("index.json");
-const RAW_BASE = "https://raw.githubusercontent.com/kitsuneorg/folderfox-themes/main/themes";
+const RAW_BASE = "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes";
 const ROLES = ["bg", "panel", "fg", "muted", "border", "hover"];
 const HEX_RE = /^#[0-9a-fA-F]{6}$/;
 const SLUG_RE = /^[a-z0-9][a-z0-9_-]{0,63}$/;

@@ -125,7 +125,7 @@ export default {
     }
 
     const owner = env.GITHUB_OWNER || "kitsuneorg";
-    const repo = env.GITHUB_REPO || "folderfox-themes";
+    const repo = env.GITHUB_REPO || "folderfox-community";
     const base = env.GITHUB_BASE || "main";
     const stamp = Date.now().toString(36);
     const slug = slugify(name);
