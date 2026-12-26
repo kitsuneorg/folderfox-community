@@ -5,55 +5,55 @@
       "id": "fox-fluent",
       "name": "Fox Fluent",
       "author": "FolderFox",
-      "count": 305,
+      "count": 475,
       "published_at": "2026-12-26T22:34:31Z",
       "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-fluent.zip",
-      "sha256": "bebc6af9047f946bf5ad709be2a954b6273781226319bd69bca98af5a6c68cb7"
+      "sha256": "55a6ca5c6c904c5bb48c6f18b4b9b89f9355205ee464448ceb96a684b6fcba58"
     },
     {
       "id": "fox-material",
       "name": "Fox Material",
       "author": "FolderFox",
-      "count": 305,
+      "count": 475,
       "published_at": "2026-12-26T22:34:31Z",
       "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-material.zip",
-      "sha256": "d2bb6ad0da544f8db4826fc01064d9be187ec9f579ded6fbf6cf7f5673873136"
+      "sha256": "e70f5941004bbf85e308e5f650f7cbf686dc10108033e4980dd5017d38bb0e8f"
     },
     {
       "id": "fox-minimal",
       "name": "Fox Minimal",
       "author": "FolderFox",
-      "count": 305,
+      "count": 475,
       "published_at": "2026-12-26T22:34:31Z",
       "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-minimal.zip",
-      "sha256": "06c2809f4344a123d64ca60df34248f8f5f7de78b86bede91e4971a0b4776a8f"
+      "sha256": "86cae6390c761f37d22337363016f0788dd039600bc4888fa8bbcb7914eedea8"
     },
     {
       "id": "fox-developer",
       "name": "Fox Developer",
       "author": "FolderFox",
-      "count": 305,
+      "count": 475,
       "published_at": "2026-12-26T22:34:31Z",
       "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-developer.zip",
-      "sha256": "7c22f2633d9882070287534257f9eba54584bf41f72892a3d7ccf3dd15af895c"
+      "sha256": "81b352a84da250e1ba0cfbc7267b7cdbf321caea150d94af31dc2c00fd83a8b9"
     },
     {
       "id": "fox-pastel",
       "name": "Fox Pastel",
       "author": "FolderFox",
-      "count": 305,
+      "count": 475,
       "published_at": "2026-12-26T22:34:31Z",
       "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-pastel.zip",
-      "sha256": "9d6bbd981028d69fc901f23b384264f3f14dfe53e3dbe7b8190429e9880896f1"
+      "sha256": "476b54668a7d23e544dce7e683597115927ee7f7f1e885b3d6fdeaa4a6361332"
     },
     {
       "id": "fox-glass",
       "name": "Fox Glass",
       "author": "FolderFox",
-      "count": 305,
+      "count": 475,
       "published_at": "2026-12-26T22:34:31Z",
       "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-glass.zip",
-      "sha256": "fe23971f07425ea69a269551790b16d7fdd9b97609d8291dde7a673a029a72aa"
+      "sha256": "d7139bf456f2c75cc6d50f83c34db393524897e5dfb6ee328d9d3057791fc368"
     }
   ]
 }

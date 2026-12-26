@@ -125,11 +125,61 @@ def draw(style, stem, color, glyph):
         else:
             path('M4 8L22 2L29 24L11 30Z',grad('t',mid,light))
         path(front if folder else 'M4 10Q4 6 8 6H24Q28 6 28 10V26Q28 30 24 30H8Q4 30 4 26Z',
-             grad('g','#e7fbff', '#68bafa' if folder else mid),'fill-opacity=".76" stroke="#d4f7ff" stroke-width="1.3"')
+             grad('g','#e7fbff', '#68bafa' if folder else mid),'fill-opacity=".49" stroke="#d4f7ff" stroke-width="1.3"')
         if not folder:
             mark(mix(color,0,.59),8,10)
         path('M6 15H24' if folder else 'M8 9H18','none','stroke="white" opacity=".8" stroke-width="1.4"')
     return ''.join(parts)+'</svg>'
+
+
+def ui_masks(style):
+    """Adapt bundled Lucide geometry to GPUI's foreground-tinted alpha masks."""
+    from xml.etree import ElementTree as ET
+    source = next((Path.home()/'.cargo/registry/src').glob('*/gpui-kit-assets-1.1.0'))
+    license_text = (source/'LICENSE-LUCIDE').read_text().replace('---', '')
+    assert '--' not in license_text
+    ET.register_namespace('', 'http://www.w3.org/2000/svg')
+    stroke, scale, cap, join, backdrop = {
+        'Fluent': ('2.25', .94, 'round', 'round', ''),
+        'Material': ('2.65', .94, 'butt', 'miter', ''),
+        'Minimal': ('1.5', 1, 'round', 'round', ''),
+        'Developer': ('2.05', .88, 'square', 'miter',
+                      '<path d="M1 7V1H7M17 23H23V17" stroke="currentColor" stroke-width="1.7" opacity=".58"/>'),
+        'Pastel': ('2.5', .79, 'round', 'round',
+                   '<rect width="24" height="24" rx="9" fill="currentColor" opacity=".19"/>'),
+        'Glass': ('2.1', .78, 'round', 'round',
+                  '<rect x=".65" y=".65" width="22.7" height="22.7" rx="6" fill="currentColor" fill-opacity=".09" stroke="currentColor" stroke-opacity=".46"/>'
+                  '<path d="M2 7Q2 2 7 2H17Q21 2 22 6L2 13Z" fill="currentColor" opacity=".15"/>'),
+    }[style]
+    for name in Path('scripts/ui-icons.txt').read_text().splitlines():
+        svg = ET.parse(source/'assets'/name).getroot()
+        assert svg.get('viewBox') == '0 0 24 24'
+        for el in svg.iter():
+            el.attrib.pop('class', None)
+            el.attrib.pop('id', None)
+            if style == 'Material' and el.tag.endswith('rect'):
+                el.set('rx', '.65')
+                el.set('ry', '.65')
+        fill = svg.get('fill', 'none')
+        tint = ''
+        if (fill == 'none' and style in ('Fluent', 'Material')
+                and any(el.tag.endswith(('rect', 'circle', 'polygon')) or
+                        el.get('d', '').lower().endswith('z') for el in svg)):
+            fill = 'currentColor'
+            tint = 'fill-opacity=".26"' if style == 'Fluent' else 'fill-opacity=".49"'
+        if style == 'Developer':
+            for el in svg.iter():
+                if el.tag.endswith('rect'):
+                    el.set('rx', '0')
+                    el.set('ry', '0')
+        offset = round(12*(1-scale), 3)
+        shapes = ''.join(ET.tostring(child, encoding='unicode') for child in svg)
+        mask = (f'<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">'
+                f'<!-- Adapted from Lucide via gpui-kit-assets 1.1.0.\n{license_text}\n-->'
+                f'{backdrop}<g transform="translate({offset} {offset}) scale({scale})" '
+                f'fill="{fill}" {tint} stroke="currentColor" stroke-width="{stroke}" '
+                f'stroke-linecap="{cap}" stroke-linejoin="{join}">{shapes}</g></svg>')
+        yield 'ui-'+Path(name).name, mask
 
 
 def build():
@@ -148,6 +198,11 @@ def build():
                     info = zipfile.ZipInfo(stem+'.svg', (2026,12,26,0,0,0))
                     info.external_attr = 0o100644 << 16
                     archive.writestr(info,draw(style,stem,color,glyph),zipfile.ZIP_DEFLATED)
+            for filename, mask in ui_masks(style):
+                info = zipfile.ZipInfo(filename, (2026,12,26,0,0,0))
+                info.external_attr = 0o100644 << 16
+                archive.writestr(info, mask, zipfile.ZIP_DEFLATED)
+                names.add(filename[:-4])
         entry = dict(id=slug,name='Fox '+style,author='FolderFox',count=len(names),
                      published_at='2026-12-26T22:34:31Z',
                      url='https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/'+str(target),
@@ -157,7 +212,7 @@ def build():
             data['packs'].append(entry)
         else:
             current.update(entry)
-        print(style,len(names)-2,'extensions')
+        print(style,len(names),'icons')
     index.write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')
 
 
