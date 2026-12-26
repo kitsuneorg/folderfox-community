@@ -125,7 +125,7 @@ def draw(style, stem, color, glyph):
         else:
             path('M4 8L22 2L29 24L11 30Z',grad('t',mid,light))
         path(front if folder else 'M4 10Q4 6 8 6H24Q28 6 28 10V26Q28 30 24 30H8Q4 30 4 26Z',
-             grad('g','#e7fbff', '#68bafa' if folder else mid),'fill-opacity=".49" stroke="#d4f7ff" stroke-width="1.3"')
+             grad('g','#e7fbff', '#68bafa' if folder else mid),'fill-opacity=".76" stroke="#d4f7ff" stroke-width="1.3"')
         if not folder:
             mark(mix(color,0,.59),8,10)
         path('M6 15H24' if folder else 'M8 9H18','none','stroke="white" opacity=".8" stroke-width="1.4"')
