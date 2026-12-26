@@ -1,4 +1,59 @@
 {
   "version": 1,
-  "packs": []
+  "packs": [
+    {
+      "id": "fox-fluent",
+      "name": "Fox Fluent",
+      "author": "FolderFox",
+      "count": 305,
+      "published_at": "2026-12-26T22:34:31Z",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-fluent.zip",
+      "sha256": "bebc6af9047f946bf5ad709be2a954b6273781226319bd69bca98af5a6c68cb7"
+    },
+    {
+      "id": "fox-material",
+      "name": "Fox Material",
+      "author": "FolderFox",
+      "count": 305,
+      "published_at": "2026-12-26T22:34:31Z",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-material.zip",
+      "sha256": "d2bb6ad0da544f8db4826fc01064d9be187ec9f579ded6fbf6cf7f5673873136"
+    },
+    {
+      "id": "fox-minimal",
+      "name": "Fox Minimal",
+      "author": "FolderFox",
+      "count": 305,
+      "published_at": "2026-12-26T22:34:31Z",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-minimal.zip",
+      "sha256": "06c2809f4344a123d64ca60df34248f8f5f7de78b86bede91e4971a0b4776a8f"
+    },
+    {
+      "id": "fox-developer",
+      "name": "Fox Developer",
+      "author": "FolderFox",
+      "count": 305,
+      "published_at": "2026-12-26T22:34:31Z",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-developer.zip",
+      "sha256": "7c22f2633d9882070287534257f9eba54584bf41f72892a3d7ccf3dd15af895c"
+    },
+    {
+      "id": "fox-pastel",
+      "name": "Fox Pastel",
+      "author": "FolderFox",
+      "count": 305,
+      "published_at": "2026-12-26T22:34:31Z",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-pastel.zip",
+      "sha256": "9d6bbd981028d69fc901f23b384264f3f14dfe53e3dbe7b8190429e9880896f1"
+    },
+    {
+      "id": "fox-glass",
+      "name": "Fox Glass",
+      "author": "FolderFox",
+      "count": 305,
+      "published_at": "2026-12-26T22:34:31Z",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/icons/packs/fox-glass.zip",
+      "sha256": "fe23971f07425ea69a269551790b16d7fdd9b97609d8291dde7a673a029a72aa"
+    }
+  ]
 }
