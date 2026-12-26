@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T15:24:05Z",
+  "updated_at": "2026-12-26T11:06:41Z",
   "themes": [
     {
       "id": "cyber-amber",
+      "published_at": "2026-12-22T12:28:05.000Z",
       "name": "Cyber Amber",
       "author": "kitsuneorg",
       "dark": true,
@@ -20,7 +21,84 @@
       "sha256": "58c0d30a13dbb97c33f03676e883c6481051c16a01e854021a2503ac182324c0"
     },
     {
+      "id": "dense-pro",
+      "design_version": 2,
+      "published_at": "2026-12-26T11:06:41.000Z",
+      "name": "Dense Pro",
+      "author": "FolderFox",
+      "dark": true,
+      "colors": [
+        "#111418",
+        "#1c2127",
+        "#f6f7f9",
+        "#abb3bf",
+        "#2f343c",
+        "#252a31"
+      ],
+      "accent": "#68a8f8",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/dense-pro.json",
+      "sha256": "9c9d067069ec9c42bc74fc3c3d7af18874a87b6937a6ab40f2b28d4e6d2c32c7"
+    },
+    {
+      "id": "developer",
+      "design_version": 2,
+      "published_at": "2026-12-26T11:06:41.000Z",
+      "name": "Developer",
+      "author": "FolderFox",
+      "dark": true,
+      "colors": [
+        "#0d1117",
+        "#161b22",
+        "#e6edf3",
+        "#9198a1",
+        "#30363d",
+        "#1f242c"
+      ],
+      "accent": "#58a6ff",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/developer.json",
+      "sha256": "e9fe7ff88e57c2481fcc79756bead17b860906fe55bf8c8309f31590ef624724"
+    },
+    {
+      "id": "industrial",
+      "design_version": 2,
+      "published_at": "2026-12-26T11:06:41.000Z",
+      "name": "Industrial",
+      "author": "FolderFox",
+      "dark": true,
+      "colors": [
+        "#161616",
+        "#262626",
+        "#f4f4f4",
+        "#a8a8a8",
+        "#393939",
+        "#2d2d2d"
+      ],
+      "accent": "#78a9ff",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/industrial.json",
+      "sha256": "a4b4c3474644ee33474bf972035de25661a0c20b56dbfb41fb9881b1be89fb90"
+    },
+    {
+      "id": "liquid-glass",
+      "design_version": 2,
+      "published_at": "2026-12-26T11:06:41.000Z",
+      "name": "Liquid Glass",
+      "author": "FolderFox",
+      "dark": true,
+      "colors": [
+        "#141821",
+        "#1c222e",
+        "#f2f5fa",
+        "#a6b1c2",
+        "#333d4f",
+        "#252d3c"
+      ],
+      "accent": "#64d2ff",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/liquid-glass.json",
+      "sha256": "591da2dd644b5254dde9b57ab734e9007867c7d0aa61f18ea9d8f896623633ea"
+    },
+    {
       "id": "midnight-fox",
+      "published_at": "2026-12-22T12:28:05.000Z",
       "name": "Midnight Fox",
       "author": "kitsuneorg",
       "dark": true,
@@ -37,7 +115,46 @@
       "sha256": "b96e1e7febe6b2a83a2c59a655b0891eca2f12627db4e994ce0d92e7c0b15abe"
     },
     {
+      "id": "minimal",
+      "design_version": 2,
+      "published_at": "2026-12-26T11:06:41.000Z",
+      "name": "Minimal",
+      "author": "FolderFox",
+      "dark": true,
+      "colors": [
+        "#09090b",
+        "#111113",
+        "#fafafa",
+        "#a1a1aa",
+        "#27272a",
+        "#18181b"
+      ],
+      "accent": "#f4f4f5",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/minimal.json",
+      "sha256": "e3d408fe67b4d0b3722df04e96df824aa84bc7dd516429432ad16ec014c1c596"
+    },
+    {
+      "id": "native-fluent",
+      "design_version": 2,
+      "published_at": "2026-12-26T11:06:41.000Z",
+      "name": "Native Fluent",
+      "author": "FolderFox",
+      "dark": true,
+      "colors": [
+        "#202020",
+        "#2b2b2b",
+        "#ffffff",
+        "#b3b3b3",
+        "#3c3c3c",
+        "#333333"
+      ],
+      "accent": "#60cdff",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/native-fluent.json",
+      "sha256": "44d2a391a4a6da838e7b320a616a456e1eb535e4481bd41c84976ab7fa340f3a"
+    },
+    {
       "id": "sakura-paper",
+      "published_at": "2026-12-22T12:28:05.000Z",
       "name": "Sakura Paper",
       "author": "kitsuneorg",
       "dark": false,
@@ -52,6 +169,44 @@
       "accent": "#d95b8c",
       "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/sakura-paper.json",
       "sha256": "57a47d89140f830ced09908816bd73460fe3c6071f31b73be8764c087d3bbf31"
+    },
+    {
+      "id": "studio-neutral",
+      "design_version": 2,
+      "published_at": "2026-12-26T11:06:41.000Z",
+      "name": "Studio Neutral",
+      "author": "FolderFox",
+      "dark": true,
+      "colors": [
+        "#1d1d1d",
+        "#252525",
+        "#ebebeb",
+        "#a8a8a8",
+        "#383838",
+        "#2e2e2e"
+      ],
+      "accent": "#69b1ff",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/studio-neutral.json",
+      "sha256": "ce117d1502be49bc62ce47c788f191a1ade8edafb2089bc24677cf3184271370"
+    },
+    {
+      "id": "tonal",
+      "design_version": 2,
+      "published_at": "2026-12-26T11:06:41.000Z",
+      "name": "Tonal",
+      "author": "FolderFox",
+      "dark": true,
+      "colors": [
+        "#141218",
+        "#211f26",
+        "#e6e0e9",
+        "#b4aebc",
+        "#36343b",
+        "#2b2930"
+      ],
+      "accent": "#d0bcff",
+      "url": "https://raw.githubusercontent.com/kitsuneorg/folderfox-community/main/themes/tonal.json",
+      "sha256": "df3d9d791305137497ffd66a0ea56a07ed9eed63eb9764ae2aa91e342d146aac"
     }
   ]
 }
