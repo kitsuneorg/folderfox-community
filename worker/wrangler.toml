@@ -6,3 +6,13 @@ compatibility_date = "2026-01-01"
 GITHUB_OWNER = "kitsuneorg"
 GITHUB_REPO = "folderfox-community"
 GITHUB_BASE = "main"
+
+[[d1_databases]]
+binding = "LIKES_DB"
+database_name = "folderfox-catalog-likes"
+database_id = "194c9d09-ddb9-4544-8cd6-9064e60e8ca5"
+
+[[ratelimits]]
+name = "LIKE_RATE_LIMITER"
+namespace_id = "962601"
+simple = { limit = 30, period = 60 }

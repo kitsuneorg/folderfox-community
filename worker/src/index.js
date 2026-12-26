@@ -1,3 +1,4 @@
+import { handleGetLikes, handlePostLike } from "./likes.js";
 import { designFields } from "./design.mjs";
 const ROLES = ["bg", "panel", "fg", "muted", "border", "hover"];
 const HEX_RE = /^#[0-9a-fA-F]{6}$/;
@@ -64,7 +65,7 @@ async function gh(env, method, apiPath, body) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (request.method === "OPTIONS") {
       return new Response(null, {
         status: 204,
@@ -76,6 +77,8 @@ export default {
       });
     }
     const url = new URL(request.url);
+    if (url.pathname === "/likes" && request.method === "GET") return handleGetLikes(request, env, ctx);
+    if (url.pathname === "/like" && request.method === "POST") return handlePostLike(request, env);
     if (request.method !== "POST" || url.pathname !== "/submit") {
       return json({ ok: false, error: "Not found" }, 404);
     }
