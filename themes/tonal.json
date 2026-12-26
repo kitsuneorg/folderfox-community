@@ -1,0 +1,30 @@
+{
+  "design_version": 2,
+  "name": "Tonal",
+  "author": "FolderFox",
+  "mode": "dark",
+  "colors": {
+    "bg": "#141218",
+    "panel": "#211f26",
+    "fg": "#e6e0e9",
+    "muted": "#b4aebc",
+    "border": "#36343b",
+    "hover": "#2b2930",
+    "accent": "#d0bcff"
+  },
+  "surface": {
+    "mode": "solid",
+    "opacity": 1.0,
+    "rim": 0.0,
+    "solid_files": false,
+    "contrast_policy": "warn"
+  },
+  "layout": {
+    "radius": 12.0,
+    "islands_gap": 6.0,
+    "density": "cozy",
+    "border_style": "none",
+    "selection_style": "pill",
+    "tab_style": "pill"
+  }
+}

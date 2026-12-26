@@ -1,10 +1,10 @@
 # FolderFox Theme Submit Worker
 
-Accepts `POST /submit` from FolderFox and opens a Pull Request in `kitsuneorg/folderfox-themes` for maintainer review.
+Accepts `POST /submit` from FolderFox and opens a Pull Request in `kitsuneorg/folderfox-community` for maintainer review.
 
 ## Deploy (3 commands)
 
-1. Create a GitHub **Fine-grained Personal Access Token** scoped **only** to `kitsuneorg/folderfox-themes` with permissions:
+1. Create a GitHub **Fine-grained Personal Access Token** scoped **only** to `kitsuneorg/folderfox-community` with permissions:
    - **Contents:** Read and write
    - **Pull requests:** Read and write
 2. Deploy to Cloudflare Workers:

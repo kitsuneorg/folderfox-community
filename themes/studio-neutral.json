@@ -1,0 +1,30 @@
+{
+  "design_version": 2,
+  "name": "Studio Neutral",
+  "author": "FolderFox",
+  "mode": "dark",
+  "colors": {
+    "bg": "#1d1d1d",
+    "panel": "#252525",
+    "fg": "#ebebeb",
+    "muted": "#a8a8a8",
+    "border": "#383838",
+    "hover": "#2e2e2e",
+    "accent": "#69b1ff"
+  },
+  "surface": {
+    "mode": "solid",
+    "opacity": 1.0,
+    "rim": 0.0,
+    "solid_files": false,
+    "contrast_policy": "warn"
+  },
+  "layout": {
+    "radius": 8.0,
+    "islands_gap": 0.0,
+    "density": "normal",
+    "border_style": "hairline",
+    "selection_style": "pill",
+    "tab_style": "pill"
+  }
+}

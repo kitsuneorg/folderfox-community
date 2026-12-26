@@ -1,0 +1,30 @@
+{
+  "design_version": 2,
+  "name": "Industrial",
+  "author": "FolderFox",
+  "mode": "dark",
+  "colors": {
+    "bg": "#161616",
+    "panel": "#262626",
+    "fg": "#f4f4f4",
+    "muted": "#a8a8a8",
+    "border": "#393939",
+    "hover": "#2d2d2d",
+    "accent": "#78a9ff"
+  },
+  "surface": {
+    "mode": "solid",
+    "opacity": 1.0,
+    "rim": 0.0,
+    "solid_files": false,
+    "contrast_policy": "warn"
+  },
+  "layout": {
+    "radius": 0.0,
+    "islands_gap": 0.0,
+    "density": "normal",
+    "border_style": "hairline",
+    "selection_style": "left_bar",
+    "tab_style": "underline"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "design_version": 2,
+  "name": "Minimal",
+  "author": "FolderFox",
+  "mode": "dark",
+  "colors": {
+    "bg": "#09090b",
+    "panel": "#111113",
+    "fg": "#fafafa",
+    "muted": "#a1a1aa",
+    "border": "#27272a",
+    "hover": "#18181b",
+    "accent": "#f4f4f5"
+  },
+  "surface": {
+    "mode": "solid",
+    "opacity": 1.0,
+    "rim": 0.0,
+    "solid_files": false,
+    "contrast_policy": "warn"
+  },
+  "layout": {
+    "radius": 6.0,
+    "islands_gap": 0.0,
+    "density": "normal",
+    "border_style": "crisp",
+    "selection_style": "fill",
+    "tab_style": "underline"
+  }
+}

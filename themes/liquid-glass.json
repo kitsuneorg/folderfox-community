@@ -1,0 +1,32 @@
+{
+  "design_version": 2,
+  "name": "Liquid Glass",
+  "author": "FolderFox",
+  "mode": "dark",
+  "colors": {
+    "bg": "#141821",
+    "panel": "#1c222e",
+    "fg": "#f2f5fa",
+    "muted": "#a6b1c2",
+    "border": "#333d4f",
+    "hover": "#252d3c",
+    "accent": "#64d2ff"
+  },
+  "surface": {
+    "mode": "blur",
+    "opacity": 0.72,
+    "tint_top": "#1f2636",
+    "tint_bottom": "#10141c",
+    "rim": 0.7,
+    "solid_files": false,
+    "contrast_policy": "warn"
+  },
+  "layout": {
+    "radius": 12.0,
+    "islands_gap": 8.0,
+    "density": "normal",
+    "border_style": "hairline",
+    "selection_style": "pill",
+    "tab_style": "pill"
+  }
+}

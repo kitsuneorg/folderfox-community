@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { designFields } from "../worker/src/design.mjs";
+import { execFileSync } from "node:child_process";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -50,9 +52,13 @@ for (const file of files) {
     errors.push(`${file}: invalid JSON: ${e.message}`);
     continue;
   }
+  try { designFields(data); } catch (e) {
+    errors.push(file + ": " + e.message);
+    continue;
+  }
   const name = typeof data.name === "string" ? data.name.trim() : "";
-  if (!name || name.length > 64 || /[\x00-\x1f]/.test(name)) {
-    errors.push(`${file}: name must be 1..=64 printable characters`);
+  if (!name || [...name].length > 40 || /\p{Cc}/u.test(name)) {
+    errors.push(`${file}: name must be 1..=40 printable characters`);
     continue;
   }
   const author = typeof data.author === "string" ? data.author.trim().slice(0, 48) : "community";
@@ -88,6 +94,8 @@ for (const file of files) {
   const sha256 = crypto.createHash("sha256").update(raw).digest("hex");
   entries.push({
     id,
+    ...(data.design_version === 2 ? { design_version: 2 } : {}),
+    published_at: new Date(execFileSync("git", ["log", "--diff-filter=A", "-1", "--format=%aI", "--", "themes/" + file], { encoding: "utf8" }).trim() || Date.now()).toISOString(),
     name,
     author: author || "community",
     dark: data.mode === "dark",

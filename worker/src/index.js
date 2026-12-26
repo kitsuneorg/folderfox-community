@@ -1,3 +1,4 @@
+import { designFields } from "./design.mjs";
 const ROLES = ["bg", "panel", "fg", "muted", "border", "hover"];
 const HEX_RE = /^#[0-9a-fA-F]{6}$/;
 const MAX_BODY = 16 * 1024;
@@ -96,9 +97,13 @@ export default {
       return json({ ok: false, error: "Invalid JSON" }, 400);
     }
 
+    let design;
+    try { design = designFields(payload); } catch (e) {
+      return json({ ok: false, error: e.message }, 400);
+    }
     const name = typeof payload.name === "string" ? payload.name.trim() : "";
-    if (!name || name.length > 64 || /[\x00-\x1f]/.test(name)) {
-      return json({ ok: false, error: "Theme name must be 1..=64 printable characters" }, 400);
+    if (!name || [...name].length > 40 || /\p{Cc}/u.test(name)) {
+      return json({ ok: false, error: "Theme name must be 1..=40 printable characters" }, 400);
     }
     const author =
       typeof payload.author === "string" && payload.author.trim()
@@ -132,7 +137,7 @@ export default {
     const fileSlug = `${slug}-${stamp.slice(-4)}`;
     const branch = `submit/${fileSlug}`;
     const filePath = `themes/${fileSlug}.json`;
-    const themeJson = JSON.stringify({ name, author, mode, colors: cleanColors }, null, 2) + "\n";
+    const themeJson = JSON.stringify({ ...design, name, author, mode, colors: cleanColors }, null, 2) + "\n";
     const contentB64 = btoa(unescape(encodeURIComponent(themeJson)));
 
     try {

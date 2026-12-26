@@ -1,0 +1,30 @@
+{
+  "design_version": 2,
+  "name": "Dense Pro",
+  "author": "FolderFox",
+  "mode": "dark",
+  "colors": {
+    "bg": "#111418",
+    "panel": "#1c2127",
+    "fg": "#f6f7f9",
+    "muted": "#abb3bf",
+    "border": "#2f343c",
+    "hover": "#252a31",
+    "accent": "#68a8f8"
+  },
+  "surface": {
+    "mode": "solid",
+    "opacity": 1.0,
+    "rim": 0.0,
+    "solid_files": false,
+    "contrast_policy": "warn"
+  },
+  "layout": {
+    "radius": 3.0,
+    "islands_gap": 0.0,
+    "density": "compact",
+    "border_style": "crisp",
+    "selection_style": "left_bar",
+    "tab_style": "attached"
+  }
+}
